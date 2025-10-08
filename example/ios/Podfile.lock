@@ -1,0 +1,43 @@
+PODS:
+  - CheckoutEventLoggerKit (1.2.4)
+  - FingerprintPro (2.2.0)
+  - Flutter (1.0.0)
+  - flutter_risk_sdk (0.0.1):
+    - Flutter
+    - Risk (= 3.0.1)
+  - integration_test (0.0.1):
+    - Flutter
+  - Risk (3.0.1):
+    - CheckoutEventLoggerKit (~> 1.2.4)
+    - FingerprintPro (= 2.2.0)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - flutter_risk_sdk (from `.symlinks/plugins/flutter_risk_sdk/ios`)
+  - integration_test (from `.symlinks/plugins/integration_test/ios`)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - CheckoutEventLoggerKit
+    - FingerprintPro
+    - Risk
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  flutter_risk_sdk:
+    :path: ".symlinks/plugins/flutter_risk_sdk/ios"
+  integration_test:
+    :path: ".symlinks/plugins/integration_test/ios"
+
+SPEC CHECKSUMS:
+  CheckoutEventLoggerKit: b780dec46295a34942780ea6230d0d5fd08aa05a
+  FingerprintPro: 72e35dc0315b75ba36eafaaed996dbb2f35f7326
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  flutter_risk_sdk: ea6f51ecf78faf6841e04b651a5f7c3393a1fff4
+  integration_test: ce0a3ffa1de96d1a89ca0ac26fca7ea18a749ef4
+  Risk: d7e3e210b7e6d3a8a711fde8b9d439f66d91d889
+
+PODFILE CHECKSUM: bbb3b55671998a7a2f1feb8b7734ce6a935957e2
+
+COCOAPODS: 1.15.2
